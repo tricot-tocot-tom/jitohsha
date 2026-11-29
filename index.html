@@ -28,7 +28,7 @@
 .archive-total-line small{font-size:11px}
 @media(max-width:360px){.archive-number{font-size:45px}.archive-item{grid-template-columns:22px minmax(0,1fr) auto}}
 
-/* ver.0.3 — とこ＆とむ制作室・長文日誌（既存の保存データと互換） */
+/* ver.0.6 — とことむの口調を調整。既存の保存データと互換 */
 .navinner{grid-template-columns:repeat(6,minmax(0,1fr))}
 .nav button{font-size:10.5px;padding:7px 1px}
 .bird-desk{padding:17px 16px 14px;background:linear-gradient(145deg,#f3fafb 0%,#fff 68%);border:1px solid #dae9ec}
@@ -66,7 +66,7 @@
 @media(max-width:350px){.bird-grid{gap:6px}.bird-member{padding:8px 6px}.bird-art{width:47px;height:47px;flex-basis:47px}.bird-speech{font-size:11px}.nav button{font-size:10px}}
 @media print{.bird-desk .desk-link,.journal-date-nav button,.journal-export{display:none}}
 
-</style></head><body><header><div><small>JITOHSHA / BOOK PRODUCTION</small><div class="brand">自灯舎｜制作手帳</div></div><div class="version">ver. 0.3<br><span id="saveStatus">端末内保存</span></div></header><div id="storagewarning" hidden>この表示環境では自動保存できません。バックアップを保存してから閉じてください。</div><main id="app"></main><nav class="nav"><div class="navinner" id="nav"></div></nav><dialog id="modal"></dialog><div id="toast" role="status"></div><input type="file" id="importFile" accept=".json,application/json" hidden><script>
+</style></head><body><header><div><small>JITOHSHA / BOOK PRODUCTION</small><div class="brand">自灯舎｜制作手帳</div></div><div class="version">ver. 0.6<br><span id="saveStatus">端末内保存</span></div></header><div id="storagewarning" hidden>この表示環境では自動保存できません。バックアップを保存してから閉じてください。</div><main id="app"></main><nav class="nav"><div class="navinner" id="nav"></div></nav><dialog id="modal"></dialog><div id="toast" role="status"></div><input type="file" id="importFile" accept=".json,application/json" hidden><script>
 const SEED={"version": 1, "title": "IMAMIYA_Melody*", "start": "2026-11-29", "end": "2026-12-28", "tasks": [{"id": "1", "date": "2026-11-29", "stage": "詩の見開き", "title": "見開き 01", "weight": 1, "done": false, "note": ""}, {"id": "2", "date": "2026-11-29", "stage": "詩の見開き", "title": "見開き 02", "weight": 1, "done": false, "note": ""}, {"id": "3", "date": "2026-11-30", "stage": "詩の見開き", "title": "見開き 03", "weight": 1, "done": false, "note": ""}, {"id": "4", "date": "2026-11-30", "stage": "詩の見開き", "title": "見開き 04", "weight": 1, "done": false, "note": ""}, {"id": "5", "date": "2026-12-02", "stage": "詩の見開き", "title": "見開き 05", "weight": 1, "done": false, "note": ""}, {"id": "6", "date": "2026-12-02", "stage": "詩の見開き", "title": "見開き 06", "weight": 1, "done": false, "note": ""}, {"id": "7", "date": "2026-12-03", "stage": "詩の見開き", "title": "見開き 07", "weight": 1, "done": false, "note": ""}, {"id": "8", "date": "2026-12-03", "stage": "詩の見開き", "title": "見開き 08", "weight": 1, "done": false, "note": ""}, {"id": "9", "date": "2026-12-05", "stage": "詩の見開き", "title": "見開き 09", "weight": 1, "done": false, "note": ""}, {"id": "10", "date": "2026-12-05", "stage": "詩の見開き", "title": "見開き 10", "weight": 1, "done": false, "note": ""}, {"id": "11", "date": "2026-12-07", "stage": "詩の見開き", "title": "見開き 11", "weight": 1, "done": false, "note": ""}, {"id": "12", "date": "2026-12-07", "stage": "詩の見開き", "title": "見開き 12", "weight": 1, "done": false, "note": ""}, {"id": "13", "date": "2026-12-08", "stage": "詩の見開き", "title": "見開き 13", "weight": 1, "done": false, "note": ""}, {"id": "14", "date": "2026-12-08", "stage": "詩の見開き", "title": "見開き 14", "weight": 1, "done": false, "note": ""}, {"id": "15", "date": "2026-12-09", "stage": "詩の見開き", "title": "見開き 15", "weight": 1, "done": false, "note": ""}, {"id": "16", "date": "2026-12-09", "stage": "詩の見開き", "title": "見開き 16", "weight": 1, "done": false, "note": ""}, {"id": "17", "date": "2026-12-11", "stage": "全体構成", "title": "掲載順序・章立ての確認", "weight": 2, "done": false, "note": ""}, {"id": "18", "date": "2026-12-12", "stage": "全体構成", "title": "全体の流れ・見開き配置の確定", "weight": 2, "done": false, "note": ""}, {"id": "19", "date": "2026-12-13", "stage": "原稿校正", "title": "はじめに・創世前夜・その他随筆", "weight": 3, "done": false, "note": ""}, {"id": "20", "date": "2026-12-15", "stage": "原稿校正", "title": "此方側の、物語。三部作", "weight": 3, "done": false, "note": ""}, {"id": "21", "date": "2026-12-16", "stage": "原稿校正", "title": "残りの随筆・コラム・あとがき・巻末", "weight": 3, "done": false, "note": ""}, {"id": "22", "date": "2026-12-18", "stage": "組版・統合", "title": "最新版原稿・PDF整理／ファイル名統一", "weight": 4, "done": false, "note": ""}, {"id": "23", "date": "2026-12-19", "stage": "組版・統合", "title": "前半統合／章扉・左右ページ確認", "weight": 4, "done": false, "note": ""}, {"id": "24", "date": "2026-12-21", "stage": "組版・統合", "title": "後半統合／巻末・奥付まで配置", "weight": 4, "done": false, "note": ""}, {"id": "25", "date": "2026-12-22", "stage": "組版・統合", "title": "ノンブル・目次・余白・白ページ調整", "weight": 4, "done": false, "note": ""}, {"id": "26", "date": "2026-12-24", "stage": "組版・統合", "title": "印刷仕様・表紙・背表紙調整／PDF出力", "weight": 4, "done": false, "note": ""}, {"id": "27", "date": "2026-12-25", "stage": "最終点検", "title": "文章の最終点検・通読・誤字脱字", "weight": 3, "done": false, "note": ""}, {"id": "28", "date": "2026-12-27", "stage": "最終点検", "title": "デザイン点検・実寸・見開き・文字・写真", "weight": 3, "done": false, "note": ""}, {"id": "29", "date": "2026-12-28", "stage": "最終点検", "title": "印刷仕様の最終確認／PDF保存・校了", "weight": 3, "done": false, "note": ""}], "days": {"2026-11-29": {"kind": "制作日", "events": [], "note": ""}, "2026-11-30": {"kind": "制作日", "events": [], "note": ""}, "2026-12-01": {"kind": "完全休日", "events": [], "note": ""}, "2026-12-02": {"kind": "制作日", "events": [], "note": ""}, "2026-12-03": {"kind": "制作日", "events": [], "note": ""}, "2026-12-04": {"kind": "予備日", "events": [], "note": ""}, "2026-12-05": {"kind": "制作日", "events": [], "note": ""}, "2026-12-06": {"kind": "完全休日", "events": [], "note": ""}, "2026-12-07": {"kind": "制作日", "events": [], "note": ""}, "2026-12-08": {"kind": "制作日", "events": [], "note": ""}, "2026-12-09": {"kind": "制作日", "events": [], "note": ""}, "2026-12-10": {"kind": "完全休日", "events": [], "note": ""}, "2026-12-11": {"kind": "制作日", "events": [], "note": ""}, "2026-12-12": {"kind": "制作日", "events": [], "note": ""}, "2026-12-13": {"kind": "制作日", "events": [], "note": ""}, "2026-12-14": {"kind": "完全休日", "events": [], "note": ""}, "2026-12-15": {"kind": "制作日", "events": [], "note": ""}, "2026-12-16": {"kind": "制作日", "events": [], "note": ""}, "2026-12-17": {"kind": "予備日", "events": [], "note": ""}, "2026-12-18": {"kind": "制作日", "events": [], "note": ""}, "2026-12-19": {"kind": "制作日", "events": [], "note": ""}, "2026-12-20": {"kind": "完全休日", "events": [], "note": ""}, "2026-12-21": {"kind": "制作日", "events": [], "note": ""}, "2026-12-22": {"kind": "制作日", "events": [], "note": ""}, "2026-12-23": {"kind": "完全休日", "events": [], "note": ""}, "2026-12-24": {"kind": "制作日", "events": [], "note": ""}, "2026-12-25": {"kind": "制作日", "events": [], "note": ""}, "2026-12-26": {"kind": "予備日", "events": [], "note": ""}, "2026-12-27": {"kind": "制作日", "events": [], "note": ""}, "2026-12-28": {"kind": "制作日", "events": [], "note": ""}}};
 
 // Saved works are a bibliographic record, not a claim that all pages are print-ready.
@@ -113,10 +113,25 @@ function birdPortrait(name){
  </svg>`;
 }
 function fullDate(s){return s.slice(0,4)+'年'+fmt(s)}
+// 鳥たちのことばはセリフだけに限定。管理画面・原稿・日誌本文は変換しない。
+// 「る→ゆ」「し・き→ち」「よ→お」は機械的な全文置換をせず、読みやすい幼児語として使う。
 function birdDesk(){
  const ds=tasksOn(selected),done=ds.filter(t=>t.done).length,day=getDay(selected),note=typeof day.note==='string'?day.note:'';
- let report=isOff(day.kind)?'今日は休息を優先する日。作業は振り替えられるよ。':ds.length?`この日の作業は${done}／${ds.length}件完了。残り${ds.length-done}件。`:'この日は制作予定の登録なし。';
- let diaryMsg=note.trim()?'日誌を預かってるよ。いつでも続きを書けるよ。':'一言からでも、今日の記録を残そう。';
+ let report;
+ if(isOff(day.kind)){
+   report='ゆかちゃん、今日はおやちみだお❤ とこが予定を見てゆ❤ のんびりちてね。';
+ }else if(!ds.length){
+   report='ゆかちゃん、今日はまだ予定がないお。やりたいことができたら、とこにおちえてね♪';
+ }else if(done===ds.length){
+   report=`やったあ！ ${ds.length}こ、ぜんぶできたお！ とこ、うれちい〜❤ 今日は花まるだお！`;
+ }else if(done>0){
+   report=`ゆかちゃん、${done}こできたお！ あと${ds.length-done}こ。とこ、ちゃんと見てゆ❤`;
+ }else{
+   report=`ゆかちゃん、今日は${ds.length}こ予定があゆお。ひとつずつでいいお。とこ、見てゆ❤`;
+ }
+ const diaryMsg=note.trim()
+   ?'ゆかちゃん、今日のおはなちも大事にあずかってゆ❤ 続きも聞かせて〜♪'
+   :'ゆかちゃん、今日のおはなち聞かせて〜♪ ひとことでも、なが〜くてもいいお❤';
  return `<section class="card bird-desk" aria-label="とことむの制作室"><div class="desk-header"><div><div class="desk-eyebrow">T O K O &amp; T O M U / PRODUCTION DESK</div><h2>とことむの制作室 🦜</h2></div><span class="desk-caption">${fmt(selected)}の報告</span></div><div class="bird-grid"><div class="bird-member toco"><div class="bird-top">${birdPortrait('toco')}<div><div class="bird-name">とこ</div><div class="bird-role">進捗・予定係</div></div></div><p class="bird-speech">${esc(report)}</p></div><div class="bird-member tomu"><div class="bird-top">${birdPortrait('tomu')}<div><div class="bird-name">とむ</div><div class="bird-role">記録・日誌係</div></div></div><p class="bird-speech">${esc(diaryMsg)}</p></div></div><button class="ghost small desk-link" data-act="openJournal" data-date="${selected}">とむの日誌を開く ›</button></section>`;
 }
 function journalEntries(){return Object.entries(db.days).filter(([s,d])=>/^\d{4}-\d{2}-\d{2}$/.test(s)&&d&&typeof d.note==='string'&&d.note.trim()).sort((a,b)=>b[0].localeCompare(a[0]));}
@@ -131,7 +146,7 @@ function journalHistoryMarkup(){
 }
 function journal(){
  const item=getDay(journalDate);const txt=typeof item.note==='string'?item.note:'';
- return `<section class="card journal-hero"><div class="journal-header"><div><div class="desk-eyebrow">JITOHSHA / DAILY JOURNAL</div><h2>制作日誌</h2></div>${birdPortrait('tomu')}</div><p class="journal-sub">とむが日々の記録係。一言でも、長い文章でも。その日のまま残しておこう。</p></section>
+ return `<section class="card journal-hero"><div class="journal-header"><div><div class="desk-eyebrow">JITOHSHA / DAILY JOURNAL</div><h2>制作日誌</h2></div>${birdPortrait('tomu')}</div><p class="journal-sub">とむ、ゆかちゃんのおはなちをあずかってゆ❤ ひとことでも、なが〜い日誌でも、なんでも書いてね♪</p></section>
  <section class="card"><div class="row between"><h2 style="margin:0">${fullDate(journalDate)}</h2><span class="pill">日付ごとに保存</span></div><div class="journal-date-nav"><button data-act="journalPrev" aria-label="前日の日誌">‹ 前日</button><input id="journalDateField" type="date" value="${journalDate}" aria-label="日誌の日付"><button data-act="journalNext" aria-label="翌日の日誌">翌日 ›</button><button class="ghost" data-act="journalToday">今日</button></div>
  <label class="field" for="journalText">今日の一言・日誌</label><textarea id="journalText" placeholder="今日、できたこと。気づいたこと。からだの具合。何でも自由に書いてね。" spellcheck="true">${esc(txt)}</textarea><div class="journal-meta"><span id="journalSaveState">入力内容を自動保存</span><span id="journalLength">${txt.length.toLocaleString('ja-JP')}文字</span></div>
  <p class="journal-help">入力欄に文字数制限はありません。ただし端末・ブラウザの保存容量には上限があります。長文や大切な記録は、下のバックアップを定期的に保存してください。日誌は既存の「制作日誌」欄とも共通です。</p></section>
